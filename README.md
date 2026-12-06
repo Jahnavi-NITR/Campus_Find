@@ -3,7 +3,7 @@
 CampusFind is a responsive campus lost and found website that helps students report, browse, and search for lost or found items within their campus.
 
 ## Live Demo
-***https://jahnavi-nitr.github.io/Campus_Find/***
+**https://jahnavi-nitr.github.io/Campus_Find/**
 
 ## Features
 
